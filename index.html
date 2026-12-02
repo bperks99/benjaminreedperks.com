@@ -81,12 +81,12 @@
     #portfolio-page-num { font-family:var(--font); font-size:0.58rem; font-weight:300; letter-spacing:0.2em; color:rgba(245,243,238,0.3); }
 
     /* ── Resume ── */
-    #view-resume.active { display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start; background:#383836; color:var(--paper); }
+    #view-resume.active { display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start; background:#383836; color:var(--paper); overflow-y:auto; min-height:0; }
     .resume-name-row { padding:28px 8vw; border-bottom:1px solid rgba(245,243,238,0.1); flex-shrink:0; }
     .resume-name { font-size:1.5rem; font-weight:300; letter-spacing:0.02em; margin-bottom:5px; color:var(--paper); }
     .resume-name span { color:var(--accent); }
     .resume-name-sub { font-size:0.62rem; letter-spacing:0.18em; text-transform:uppercase; color:rgba(245,243,238,0.45); }
-    .resume-body { display:grid; grid-template-columns:1fr 1px 1fr; flex:1; min-height:0; overflow:hidden; }
+    .resume-body { display:grid; grid-template-columns:1fr 1px 1fr; flex:1 0 auto; }
     .resume-col-left { padding:4vh 4vw 4vh 8vw; display:flex; flex-direction:column; }
     .resume-col-right { padding:4vh 8vw 4vh 4vw; display:flex; flex-direction:column; justify-content:space-between; }
     .resume-col-divider { background:rgba(245,243,238,0.1); }
@@ -223,7 +223,7 @@
   <div class="view" id="view-resume">
     <div class="resume-name-row">
       <p class="resume-name">Benjamin Reed <span>Perks</span></p>
-      <p class="resume-name-sub">Architecture &amp; Design &nbsp;·&nbsp; Philadelphia, PA</p>
+      <p class="resume-name-sub">LEED Green Associate</p>
     </div>
     <div class="resume-body">
       <div class="resume-col-left">
@@ -231,19 +231,19 @@
           <p class="resume-block-title">Work Experience</p>
           <div class="resume-entry">
             <div class="resume-entry-header"><div><p class="resume-org">Crough Center for Architecture</p><p class="resume-org-sub">Catholic University of America</p><p class="resume-role">3D Print Lab Technician</p></div><p class="resume-year">Sept. 2024 – May 2025</p></div>
-            <ul class="resume-bullets"><li>Maintained and operated 3D printers and lab equipment</li><li>Led introductory training sessions in 3D modeling, printer operation, and slicer software for incoming students</li></ul>
+            <ul class="resume-bullets"><li>First student to hold the role; maintained and repaired the lab’s fleet of 3D printers</li><li>Led training seminars for 15+ students in 3D modeling, printing, and slicer software</li><li>Inspected every student model and approved it for printing</li></ul>
           </div>
           <div class="resume-entry">
             <div class="resume-entry-header"><div><p class="resume-org">HDR</p><p class="resume-org-sub">Philadelphia, PA</p><p class="resume-role">Design Intern</p></div><p class="resume-year">June – Aug. 2024</p></div>
-            <ul class="resume-bullets"><li>Developed BIM models in Revit for active projects</li><li>Conducted research on building codes and materials specifications</li></ul>
+            <ul class="resume-bullets"><li>Generated life safety plans documenting code compliance for Penn Medicine’s Pavilion</li><li>Designed sheet layouts and formatted Revit CDs for Temple Women &amp; Families Hospital</li><li>Selected accessible shower fixtures from manufacturer specs and drew them into elevations</li></ul>
           </div>
           <div class="resume-entry">
             <div class="resume-entry-header"><div><p class="resume-org">Philadelphia Cricket Club</p><p class="resume-org-sub">Chestnut Hill, PA</p><p class="resume-role">Tennis Pro</p></div><p class="resume-year">June – Aug. 2023<br>June 2025 – Present</p></div>
-            <ul class="resume-bullets"><li>Directed Camp Cricket summer program for 25–30 children, ages 3–5</li><li>Ran Junior Camp summer program for 10–15 children, ages 8–14</li></ul>
+            <ul class="resume-bullets"><li>Directed youth summer camps, ages 3–15</li><li>Ran junior and adult tennis clinics and taught private lessons</li></ul>
           </div>
           <div class="resume-entry">
             <div class="resume-entry-header"><div><p class="resume-org">Synalovski Romanik Saye</p><p class="resume-org-sub">Fort Lauderdale, FL</p><p class="resume-role">Architectural Intern</p></div><p class="resume-year">June – July 2022</p></div>
-            <ul class="resume-bullets"><li>Generated as-built drawings on site for commercial renovations</li><li>Collaborated on AutoCAD documentation packages</li></ul>
+            <ul class="resume-bullets"><li>Drew on-site as-builts for commercial renovations</li><li>Collaborated on AutoCAD documentation packages</li></ul>
           </div>
         </div>
       </div>
@@ -252,22 +252,22 @@
         <div class="resume-block">
           <p class="resume-block-title">Education</p>
           <div class="resume-entry">
-            <div class="resume-entry-header"><div><p class="resume-org">Catholic University of America</p><p class="resume-org-sub">Washington, D.C.</p><p class="resume-role">Bachelor of Architecture</p></div><p class="resume-year">2021 – 2025</p></div>
-            <ul class="resume-bullets"><li>GPA 3.48</li><li>Dean's List — Fall 2021, Fall 2023, Spring 2024, Fall 2024, Spring 2025</li></ul>
+            <div class="resume-entry-header"><div><p class="resume-org">Catholic University of America</p><p class="resume-org-sub">Washington, D.C.</p><p class="resume-role">Bachelor of Science in Architecture</p></div><p class="resume-year">2021 – 2025</p></div>
+            <ul class="resume-bullets"><li>GPA 3.484</li><li>Dean's List — Spring 2022, Fall 2023, Spring 2024, Fall 2024, Spring 2025</li><li>Harris Cup Nominee (2025) — career excellence in academics, athletics, leadership, and service</li></ul>
           </div>
         </div>
         <div class="resume-block">
           <p class="resume-block-title">Athletics</p>
           <div class="resume-entry">
             <div class="resume-entry-header"><div><p class="resume-org">CUA Men's Tennis Team</p><p class="resume-org-sub">Catholic University of America</p></div><p class="resume-year">2021 – 2025</p></div>
-            <ul class="resume-bullets"><li>Team Captain, 2024–25</li><li>Harris Cup Nominee</li><li>ITA Scholar Athlete</li><li>Student Athlete Advisory Committee — Spirit &amp; Events Subcommittee Coordinator</li></ul>
+            <ul class="resume-bullets"><li>Team Captain, 2024–2025</li><li>34 career wins, top 10 in program history</li><li>ITA Scholar Athlete</li><li>Student Athlete Advisory Committee — Team Leader; Spirit &amp; Events Subcommittee Coordinator</li></ul>
           </div>
         </div>
         <div class="resume-block">
           <p class="resume-block-title">Skills</p>
           <div class="skills-grid">
-            <div><p class="skill-group-label">Software</p><ul class="skill-list"><li>Rhinoceros 3D</li><li>Autodesk Fusion</li><li>AutoCAD / Revit</li><li>Photoshop</li><li>InDesign</li></ul></div>
-            <div><p class="skill-group-label">Fabrication</p><ul class="skill-list"><li>3D Printing</li><li>Ultimaker Cura</li><li>Bambu Studio</li><li>Modelmaking</li></ul></div>
+            <div><p class="skill-group-label">Software</p><ul class="skill-list"><li>Rhinoceros 3D</li><li>Autodesk Fusion</li><li>AutoCAD / Revit</li><li>Photoshop / InDesign</li><li>Cura / Bambu Studio</li></ul></div>
+            <div><p class="skill-group-label">Fabrication</p><ul class="skill-list"><li>3D Printing</li><li>Laser Cutting</li><li>Woodshop Tools</li><li>Lathe Machining</li><li>Hand Drafting</li></ul></div>
           </div>
         </div>
         <div class="resume-block">
@@ -276,7 +276,7 @@
         </div>
       </div>
     </div>
-    <div class="resume-footer"><a href="#" class="resume-dl">Download Full CV &nbsp;↗</a></div>
+    <div class="resume-footer"><a href="Benjamin_Perks_CV.pdf" target="_blank" rel="noopener" class="resume-dl">Download Full CV &nbsp;↗</a></div>
   </div>
 
   <div class="view" id="view-contact">
